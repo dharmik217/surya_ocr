@@ -1,0 +1,24 @@
+Reading: 2961470_Amusement_raw.txt
+ Buyer: SHANTEL LUBRANO
+ AKA: CITI FIELD 05D881
+ OrigLoc: 
+ Zip: 53234
+ Discount: 0.0
+ Items: ['DEFAULT ITEM']
+---
+Reading: 2961505_Amusement_raw.txt
+ Buyer: Mofe Itiola
+ AKA: 
+ OrigLoc: TX
+ Zip: 60695
+ Discount: 0.0
+ Items: ['GRAHL-72D3', 'LGT-2-REM', 'LEADS20']
+---
+Reading: 2961086_Applebees_raw.txt
+ Buyer: Angela Sanchez
+ AKA: CSCS-CO-OP
+ OrigLoc: 
+ Zip: 60695
+ Discount: 0.0
+ Items: ['DEFAULT ITEM']
+---

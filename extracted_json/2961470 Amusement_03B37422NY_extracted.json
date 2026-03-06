@@ -1,0 +1,36 @@
+{
+    "customerName": "Singer Equipment",
+    "po": "03B37422NY",
+    "phoneNumber": "",
+    "buyerName": "SHANTEL LUBRANO",
+    "aka": "",
+    "storeNumber": "",
+    "originationLocation": "",
+    "enduserZip": "07503",
+    "workgroup": "",
+    "freightTerms": "",
+    "scheduleShipDate": "2026-02-03",
+    "desiredShipDate": "",
+    "marketSegment": "Amusement/Areana/Museum",
+    "overallPrice": 5422.0,
+    "oneTimeDiscount": 0.0,
+    "items": [],
+    "shipToAddress": {
+        "name": "M TUCKER DIVISION OF",
+        "address1": "SINGER NY LLC",
+        "address2": "1200 MADISON AVE",
+        "city": "PATERSON",
+        "state": "NJ",
+        "zip": "07503",
+        "country": "US"
+    },
+    "billingAddress": {
+        "name": "Singer Equipment",
+        "address1": "",
+        "address2": "",
+        "city": "",
+        "state": "",
+        "zip": "",
+        "country": ""
+    }
+}

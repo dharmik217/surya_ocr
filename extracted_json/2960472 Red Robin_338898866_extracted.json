@@ -1,0 +1,49 @@
+{
+    "customerName": "IRARGER OFFICIAL OF",
+    "po": "338898866",
+    "phoneNumber": "3603561823",
+    "buyerName": "Benjamin Braga",
+    "aka": "RDRBN",
+    "storeNumber": "",
+    "originationLocation": "",
+    "enduserZip": "",
+    "workgroup": "Hatco Corporate",
+    "freightTerms": "USD US Dollars",
+    "scheduleShipDate": "2026-01-28",
+    "desiredShipDate": "",
+    "marketSegment": "Restaurant",
+    "overallPrice": 0.0,
+    "oneTimeDiscount": 0.0,
+    "items": [
+        {
+            "item": "Default Item",
+            "qty": 1,
+            "unitPrice": 0.0,
+            "requestDate": "2026-01-28",
+            "priceDate": "2026-01-28",
+            "concept": "RDRBN",
+            "family": "DEF",
+            "model": "DEFAULT ITEM",
+            "deliveryServices": "",
+            "features": ""
+        }
+    ],
+    "shipToAddress": {
+        "name": "Message:",
+        "address1": "Sent: Wednesday, January 28, 2026 4:28 PM",
+        "address2": "RED ROBIN #731",
+        "city": "Unknown City",
+        "state": "WA",
+        "zip": "10157",
+        "country": "US"
+    },
+    "billingAddress": {
+        "name": "Message:",
+        "address1": "Sent: Wednesday, January 28, 2026 4:28 PM",
+        "address2": "RED ROBIN #731",
+        "city": "Unknown City",
+        "state": "WA",
+        "zip": "10157",
+        "country": "US"
+    }
+}

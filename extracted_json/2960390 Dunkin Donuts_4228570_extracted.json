@@ -1,0 +1,49 @@
+{
+    "customerName": "Maegan Parsons\nFranke Foodservice Systems",
+    "po": "4228570",
+    "phoneNumber": "8005437521",
+    "buyerName": "",
+    "aka": "Dunkin",
+    "storeNumber": "",
+    "originationLocation": "",
+    "enduserZip": "37334",
+    "workgroup": "Hatco Corporate",
+    "freightTerms": "Per Instructions",
+    "scheduleShipDate": "2026-01-28",
+    "desiredShipDate": "2026-03-04",
+    "marketSegment": "Per Instructions",
+    "overallPrice": 14980.0,
+    "oneTimeDiscount": 0.0,
+    "items": [
+        {
+            "item": "Default Item",
+            "qty": 1,
+            "unitPrice": 14980.0,
+            "requestDate": "2026-01-28",
+            "priceDate": "2026-01-28",
+            "concept": "Dunkin",
+            "family": "DEF",
+            "model": "DEFAULT ITEM",
+            "deliveryServices": "",
+            "features": ""
+        }
+    ],
+    "shipToAddress": {
+        "name": "Franke Foodservice Systems",
+        "address1": "Americas Inc.",
+        "address2": "1 FRANKE BLVD",
+        "city": "FAYETTEVILLE",
+        "state": "TN",
+        "zip": "37334",
+        "country": "US"
+    },
+    "billingAddress": {
+        "name": "Franke Foodservice Systems",
+        "address1": "Americas Inc.",
+        "address2": "1 FRANKE BLVD",
+        "city": "FAYETTEVILLE",
+        "state": "TN",
+        "zip": "37334",
+        "country": "US"
+    }
+}

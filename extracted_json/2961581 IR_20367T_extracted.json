@@ -1,0 +1,36 @@
+{
+    "customerName": "Blue Ridge Restaurant Equipment",
+    "po": "20367T",
+    "phoneNumber": "",
+    "buyerName": "",
+    "aka": "GEMELLI",
+    "storeNumber": "",
+    "originationLocation": "",
+    "enduserZip": "28806",
+    "workgroup": "",
+    "freightTerms": "",
+    "scheduleShipDate": "2026-02-04",
+    "desiredShipDate": "",
+    "marketSegment": "Restaurant",
+    "overallPrice": 1167.0,
+    "oneTimeDiscount": 0.0,
+    "items": [],
+    "shipToAddress": {
+        "name": "Blue Ridge Restaurant Equipment LLC",
+        "address1": "16 Piney Park Rd",
+        "address2": "",
+        "city": "Asheville",
+        "state": "NC",
+        "zip": "28806",
+        "country": "US"
+    },
+    "billingAddress": {
+        "name": "Blue Ridge Restaurant Equipment",
+        "address1": "",
+        "address2": "",
+        "city": "",
+        "state": "",
+        "zip": "",
+        "country": ""
+    }
+}

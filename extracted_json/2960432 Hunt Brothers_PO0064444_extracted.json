@@ -1,0 +1,49 @@
+{
+    "customerName": "ADVANTAGE GROUP",
+    "po": "PO0064444",
+    "phoneNumber": "8005337132",
+    "buyerName": "",
+    "aka": "BUFFETPZA",
+    "storeNumber": "",
+    "originationLocation": "",
+    "enduserZip": "",
+    "workgroup": "Hatco Corporate",
+    "freightTerms": "",
+    "scheduleShipDate": "2026-01-29",
+    "desiredShipDate": "",
+    "marketSegment": "Convenience",
+    "overallPrice": 2898.08,
+    "oneTimeDiscount": 0.0,
+    "items": [
+        {
+            "item": "Default Item",
+            "qty": 1,
+            "unitPrice": 2898.08,
+            "requestDate": "2026-01-29",
+            "priceDate": "2026-01-29",
+            "concept": "BUFFETPZA",
+            "family": "DEF",
+            "model": "DEFAULT ITEM",
+            "deliveryServices": "",
+            "features": ""
+        }
+    ],
+    "shipToAddress": {
+        "name": "BLOOM 756",
+        "address1": "Ext.",
+        "address2": "Phone:",
+        "city": "Unknown City",
+        "state": "KY",
+        "zip": "64444",
+        "country": "US"
+    },
+    "billingAddress": {
+        "name": "BLOOM 756",
+        "address1": "Ext.",
+        "address2": "Phone:",
+        "city": "Unknown City",
+        "state": "KY",
+        "zip": "64444",
+        "country": "US"
+    }
+}

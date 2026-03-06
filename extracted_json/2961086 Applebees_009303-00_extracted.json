@@ -1,0 +1,36 @@
+{
+    "customerName": "REPRINT",
+    "po": "009303-00",
+    "phoneNumber": "8176405415",
+    "buyerName": "Angela Sanchez",
+    "aka": "DUAL BRAND IHOP/APPLEBEE’S –",
+    "storeNumber": "",
+    "originationLocation": "",
+    "enduserZip": "76011",
+    "workgroup": "",
+    "freightTerms": "Ship Via\nPO Type\nBuyer",
+    "scheduleShipDate": "2026-02-02",
+    "desiredShipDate": "",
+    "marketSegment": "Restaurant",
+    "overallPrice": 2940.54,
+    "oneTimeDiscount": 0.0,
+    "items": [],
+    "shipToAddress": {
+        "name": "2901 E Randol Mill Rd.",
+        "address1": "",
+        "address2": "",
+        "city": "Arlington",
+        "state": "TX",
+        "zip": "76011",
+        "country": "US"
+    },
+    "billingAddress": {
+        "name": "REPRINT",
+        "address1": "",
+        "address2": "",
+        "city": "",
+        "state": "",
+        "zip": "",
+        "country": ""
+    }
+}

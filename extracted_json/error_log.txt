@@ -1,0 +1,43 @@
+2960390 Dunkin Donuts.PDF | Success
+2960432 Hunt Brothers.PDF | Success
+2960472 Red Robin.pdf | Failed | overallPrice is zero or invalid
+2960928 Bonefish Grill.PDF | FAILED | PDF→image error: Cannot convert PDF → images.
+Install one of:
+  pip install pdf2image   (+ poppler on PATH)
+  pip install pypdfium2
+Original error: C:\Users\dharmik\OneDrive\Desktop\printdeed\surya_ocr\intern_task\scripts\input_pdfs\2960928 Bonefish Grill.PDF
+2961086 Applebees.PDF | FAILED | PDF→image error: Cannot convert PDF → images.
+Install one of:
+  pip install pdf2image   (+ poppler on PATH)
+  pip install pypdfium2
+Original error: C:\Users\dharmik\OneDrive\Desktop\printdeed\surya_ocr\intern_task\scripts\input_pdfs\2961086 Applebees.PDF
+2961423 College.PDF | FAILED | PDF→image error: Cannot convert PDF → images.
+Install one of:
+  pip install pdf2image   (+ poppler on PATH)
+  pip install pypdfium2
+Original error: C:\Users\dharmik\OneDrive\Desktop\printdeed\surya_ocr\intern_task\scripts\input_pdfs\2961423 College.PDF
+2961463 Olive Garden.PDF | FAILED | PDF→image error: Cannot convert PDF → images.
+Install one of:
+  pip install pdf2image   (+ poppler on PATH)
+  pip install pypdfium2
+Original error: C:\Users\dharmik\OneDrive\Desktop\printdeed\surya_ocr\intern_task\scripts\input_pdfs\2961463 Olive Garden.PDF
+2961470 Amusement.PDF | FAILED | PDF→image error: Cannot convert PDF → images.
+Install one of:
+  pip install pdf2image   (+ poppler on PATH)
+  pip install pypdfium2
+Original error: C:\Users\dharmik\OneDrive\Desktop\printdeed\surya_ocr\intern_task\scripts\input_pdfs\2961470 Amusement.PDF
+2961505 Amusement.PDF | FAILED | PDF→image error: Cannot convert PDF → images.
+Install one of:
+  pip install pdf2image   (+ poppler on PATH)
+  pip install pypdfium2
+Original error: C:\Users\dharmik\OneDrive\Desktop\printdeed\surya_ocr\intern_task\scripts\input_pdfs\2961505 Amusement.PDF
+2961516 Hospital.PDF | FAILED | PDF→image error: Cannot convert PDF → images.
+Install one of:
+  pip install pdf2image   (+ poppler on PATH)
+  pip install pypdfium2
+Original error: C:\Users\dharmik\OneDrive\Desktop\printdeed\surya_ocr\intern_task\scripts\input_pdfs\2961516 Hospital.PDF
+2961581 IR.PDF | FAILED | PDF→image error: Cannot convert PDF → images.
+Install one of:
+  pip install pdf2image   (+ poppler on PATH)
+  pip install pypdfium2
+Original error: C:\Users\dharmik\OneDrive\Desktop\printdeed\surya_ocr\intern_task\scripts\input_pdfs\2961581 IR.PDF

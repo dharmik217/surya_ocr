@@ -1,0 +1,49 @@
+{
+    "customerName": "230 WEST 700 SOUTH",
+    "po": "162855",
+    "phoneNumber": "",
+    "buyerName": "",
+    "aka": "",
+    "storeNumber": "",
+    "originationLocation": "",
+    "enduserZip": "80401",
+    "workgroup": "",
+    "freightTerms": "Freight\nExpected\nCustomer",
+    "scheduleShipDate": "2026-02-03",
+    "desiredShipDate": "",
+    "marketSegment": "Healthcare",
+    "overallPrice": 0.0,
+    "oneTimeDiscount": 0.0,
+    "items": [
+        {
+            "item": "HZMS-24",
+            "qty": 50,
+            "unitPrice": 3797.5,
+            "requestDate": "2026-02-03",
+            "priceDate": "2026-02-03",
+            "concept": "",
+            "family": "",
+            "model": "HZMS-24",
+            "deliveryServices": "",
+            "features": ""
+        }
+    ],
+    "shipToAddress": {
+        "name": "IHC-LUTHERAN",
+        "address1": "IHC-LUTHERAN",
+        "address2": "IHC-LUTHERAN",
+        "city": "WHEAT RIDGE",
+        "state": "CO",
+        "zip": "80401",
+        "country": "US"
+    },
+    "billingAddress": {
+        "name": "230 WEST 700 SOUTH",
+        "address1": "",
+        "address2": "",
+        "city": "",
+        "state": "",
+        "zip": "",
+        "country": ""
+    }
+}

@@ -1,0 +1,36 @@
+{
+    "customerName": "BONEFISH",
+    "po": "300231846",
+    "phoneNumber": "",
+    "buyerName": "Mofe Itiola",
+    "aka": "BONEFISH",
+    "storeNumber": "0706",
+    "originationLocation": "FL",
+    "enduserZip": "60695",
+    "workgroup": "",
+    "freightTerms": "For delivery term or delivery method discrepancies",
+    "scheduleShipDate": "2026-01-30",
+    "desiredShipDate": "",
+    "marketSegment": "Restaurant",
+    "overallPrice": 1143.5,
+    "oneTimeDiscount": 0.0,
+    "items": [],
+    "shipToAddress": {
+        "name": "HATCO CORP",
+        "address1": "BONEFISH GRILL #0706",
+        "address2": "5920 Kingstowne Town Ctr",
+        "city": "CHICAGO",
+        "state": "IL",
+        "zip": "60695",
+        "country": "US"
+    },
+    "billingAddress": {
+        "name": "TriMark USA, LLC",
+        "address1": "2801 S VALLEY PKWY STE 200",
+        "address2": "",
+        "city": "LEWISVILLE",
+        "state": "TX",
+        "zip": "75067",
+        "country": "US"
+    }
+}

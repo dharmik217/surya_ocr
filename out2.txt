@@ -1,0 +1,12 @@
+Reading: 2960472_Red_Robin_raw.txt
+ Customer: BARGERE MICH NES
+ Buyer: Benjamin Braga
+ AKA: RDRBN
+ Items: ['HATFF2100+']
+---
+Reading: 2961086_Applebees_raw.txt
+ Customer: Rsi Tx
+ Buyer: Angela Sanchez
+ AKA: DUAL BRAND IHOP/APPLEBEE’S –
+ Items: []
+---

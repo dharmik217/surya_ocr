@@ -1,0 +1,36 @@
+{
+    "customerName": "Restaurant Supply",
+    "po": "C760459",
+    "phoneNumber": "4146152280",
+    "buyerName": "",
+    "aka": "",
+    "storeNumber": "",
+    "originationLocation": "",
+    "enduserZip": "89502",
+    "workgroup": "",
+    "freightTerms": "Class\nWeight\nMfr\nTotal",
+    "scheduleShipDate": "2026-02-02",
+    "desiredShipDate": "",
+    "marketSegment": "Restaurant",
+    "overallPrice": 9.75,
+    "oneTimeDiscount": 0.0,
+    "items": [],
+    "shipToAddress": {
+        "name": "0021085-Olive Garden USA",
+        "address1": "REPLACEMENT FOR SERIAL# 9284660309",
+        "address2": "PO Total 1.049.75 USD",
+        "city": "RENO",
+        "state": "NV",
+        "zip": "89502",
+        "country": "US"
+    },
+    "billingAddress": {
+        "name": "construction, 4100 watts, NSF, cULus, Made in USA",
+        "address1": "Darden",
+        "address2": "here.",
+        "city": "Orlando",
+        "state": "FL",
+        "zip": "32869",
+        "country": "US"
+    }
+}
